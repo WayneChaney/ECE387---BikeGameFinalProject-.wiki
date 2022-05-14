@@ -12,7 +12,7 @@ Describes the materials used for the project
 
 **Page 3: Physical Design**
 
-Describes the physical layout of the project
+Describes the physical layout of the project. This is where the demo videos and overall design image is located.
 
 **Page 4: Code Design**
 
