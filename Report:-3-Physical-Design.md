@@ -28,4 +28,4 @@ There is also a video to show how it works as well
 
 Video on Bike- Playing Worlds Hardest Game https://www.youtube.com/watch?v=RlkG4aDkbvc
 
-Video of Bike Playing Subway Surfers and Temple run https://youtu.be/OoCq7Q7rN1g
+Video of Bike Playing Subway Surfers and Temple run https://www.youtube.com/watch?v=v9UkLm-Sf4Y&feature=youtu.be
