@@ -1,5 +1,3 @@
-Put report stuff here
-
 Setting up interrupt for speed sensor: 
 
 attachInterrupt(digitalPinToInterrupt(0), rotationCount , FALLING);
